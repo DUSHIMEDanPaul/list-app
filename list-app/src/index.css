@@ -1,0 +1,12 @@
+.hover li:hover{
+  color:rgb(209, 113, 23);
+  cursor:pointer;
+}
+.hovers li:hover{ color:rgb(209, 113, 23);
+  cursor:pointer;}
+  .hover1{
+    display:none;
+  }
+    .hover2{
+    display:none;
+  }
